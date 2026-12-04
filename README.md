@@ -1,2 +1,2 @@
 # gglabs-site
-Open R&amp;D and collaborative learning hub for Golden Gate Learning Labs (gglabs.study)—welcoming students, researchers and professionals across AI, ML, Neuro-Space and open-source tech.
+Official website of Golden Gate Learning Labs — an independent initiative for open-source engineering, self-directed learning, research and collaboration.
